@@ -1,0 +1,3200 @@
+{
+  "dataset_A_ge3years": {
+    "config": {
+      "name": "dataset_A_ge3years",
+      "min_years": 3,
+      "label": "≥3年",
+      "split_method": "time"
+    },
+    "individual_count": 108,
+    "total_train_images": 2095,
+    "total_test_images": 1719,
+    "individual_details": [
+      {
+        "individual_id": "t001",
+        "total_images": 22,
+        "train_images": 10,
+        "test_images": 12,
+        "span_years": 4.03,
+        "min_date": "2010-07-02",
+        "max_date": "2014-07-14",
+        "split_date": "2013-04-28"
+      },
+      {
+        "individual_id": "t004",
+        "total_images": 54,
+        "train_images": 48,
+        "test_images": 6,
+        "span_years": 3.01,
+        "min_date": "2010-07-10",
+        "max_date": "2013-07-14",
+        "split_date": "2012-08-18"
+      },
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 17,
+        "test_images": 34,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2017-10-25"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 24,
+        "test_images": 10,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-10-27"
+      },
+      {
+        "individual_id": "t013",
+        "total_images": 18,
+        "train_images": 4,
+        "test_images": 14,
+        "span_years": 4.97,
+        "min_date": "2011-07-10",
+        "max_date": "2016-06-29",
+        "split_date": "2015-01-01"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 19,
+        "test_images": 12,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2017-01-26"
+      },
+      {
+        "individual_id": "t015",
+        "total_images": 36,
+        "train_images": 12,
+        "test_images": 24,
+        "span_years": 4.96,
+        "min_date": "2011-07-10",
+        "max_date": "2016-06-26",
+        "split_date": "2014-12-30"
+      },
+      {
+        "individual_id": "t020",
+        "total_images": 36,
+        "train_images": 9,
+        "test_images": 27,
+        "span_years": 3.96,
+        "min_date": "2011-07-25",
+        "max_date": "2015-07-11",
+        "split_date": "2014-05-03"
+      },
+      {
+        "individual_id": "t022",
+        "total_images": 20,
+        "train_images": 10,
+        "test_images": 10,
+        "span_years": 4.94,
+        "min_date": "2011-07-25",
+        "max_date": "2016-07-02",
+        "split_date": "2015-01-08"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 33,
+        "test_images": 16,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2017-03-29"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 16,
+        "test_images": 24,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2017-02-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 30,
+        "test_images": 33,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-02-12"
+      },
+      {
+        "individual_id": "t029",
+        "total_images": 12,
+        "train_images": 4,
+        "test_images": 8,
+        "span_years": 3.99,
+        "min_date": "2012-07-05",
+        "max_date": "2016-07-01",
+        "split_date": "2015-04-21"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 34,
+        "test_images": 42,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2018-10-18"
+      },
+      {
+        "individual_id": "t034",
+        "total_images": 26,
+        "train_images": 14,
+        "test_images": 12,
+        "span_years": 3.95,
+        "min_date": "2012-07-10",
+        "max_date": "2016-06-23",
+        "split_date": "2015-04-17"
+      },
+      {
+        "individual_id": "t035",
+        "total_images": 30,
+        "train_images": 13,
+        "test_images": 17,
+        "span_years": 5.95,
+        "min_date": "2012-07-11",
+        "max_date": "2018-06-25",
+        "split_date": "2016-09-11"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 14,
+        "test_images": 20,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2018-02-16"
+      },
+      {
+        "individual_id": "t040",
+        "total_images": 34,
+        "train_images": 6,
+        "test_images": 28,
+        "span_years": 3.01,
+        "min_date": "2012-07-12",
+        "max_date": "2015-07-19",
+        "split_date": "2014-08-23"
+      },
+      {
+        "individual_id": "t043",
+        "total_images": 26,
+        "train_images": 22,
+        "test_images": 4,
+        "span_years": 5.96,
+        "min_date": "2012-07-17",
+        "max_date": "2018-07-02",
+        "split_date": "2016-09-17"
+      },
+      {
+        "individual_id": "t048",
+        "total_images": 116,
+        "train_images": 56,
+        "test_images": 60,
+        "span_years": 4.89,
+        "min_date": "2012-07-25",
+        "max_date": "2017-06-16",
+        "split_date": "2015-12-28"
+      },
+      {
+        "individual_id": "t052",
+        "total_images": 18,
+        "train_images": 6,
+        "test_images": 12,
+        "span_years": 5.02,
+        "min_date": "2013-06-24",
+        "max_date": "2018-07-03",
+        "split_date": "2016-12-30"
+      },
+      {
+        "individual_id": "t062",
+        "total_images": 34,
+        "train_images": 22,
+        "test_images": 12,
+        "span_years": 5.93,
+        "min_date": "2013-07-10",
+        "max_date": "2019-06-15",
+        "split_date": "2017-09-03"
+      },
+      {
+        "individual_id": "t063",
+        "total_images": 60,
+        "train_images": 35,
+        "test_images": 25,
+        "span_years": 3.0,
+        "min_date": "2013-07-10",
+        "max_date": "2016-07-11",
+        "split_date": "2015-08-17"
+      },
+      {
+        "individual_id": "t064",
+        "total_images": 22,
+        "train_images": 14,
+        "test_images": 8,
+        "span_years": 4.02,
+        "min_date": "2013-07-12",
+        "max_date": "2017-07-19",
+        "split_date": "2016-05-05"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 27,
+        "test_images": 24,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-02-08"
+      },
+      {
+        "individual_id": "t068",
+        "total_images": 28,
+        "train_images": 15,
+        "test_images": 13,
+        "span_years": 6.94,
+        "min_date": "2013-07-25",
+        "max_date": "2020-07-04",
+        "split_date": "2018-06-04"
+      },
+      {
+        "individual_id": "t069",
+        "total_images": 16,
+        "train_images": 12,
+        "test_images": 4,
+        "span_years": 4.91,
+        "min_date": "2013-07-25",
+        "max_date": "2018-06-21",
+        "split_date": "2016-12-31"
+      },
+      {
+        "individual_id": "t070",
+        "total_images": 21,
+        "train_images": 15,
+        "test_images": 6,
+        "span_years": 6.91,
+        "min_date": "2013-07-30",
+        "max_date": "2020-06-27",
+        "split_date": "2018-06-01"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 13,
+        "test_images": 31,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2019-02-12"
+      },
+      {
+        "individual_id": "t074",
+        "total_images": 13,
+        "train_images": 7,
+        "test_images": 6,
+        "span_years": 3.78,
+        "min_date": "2013-09-01",
+        "max_date": "2017-06-12",
+        "split_date": "2016-04-24"
+      },
+      {
+        "individual_id": "t075",
+        "total_images": 29,
+        "train_images": 18,
+        "test_images": 11,
+        "span_years": 4.02,
+        "min_date": "2014-06-25",
+        "max_date": "2018-07-03",
+        "split_date": "2017-04-18"
+      },
+      {
+        "individual_id": "t076",
+        "total_images": 31,
+        "train_images": 19,
+        "test_images": 12,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2018-09-06"
+      },
+      {
+        "individual_id": "t077",
+        "total_images": 15,
+        "train_images": 9,
+        "test_images": 6,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2018-09-06"
+      },
+      {
+        "individual_id": "t080",
+        "total_images": 13,
+        "train_images": 4,
+        "test_images": 9,
+        "span_years": 4.96,
+        "min_date": "2014-06-28",
+        "max_date": "2019-06-13",
+        "split_date": "2017-12-17"
+      },
+      {
+        "individual_id": "t085",
+        "total_images": 18,
+        "train_images": 4,
+        "test_images": 14,
+        "span_years": 6.99,
+        "min_date": "2014-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-05-22"
+      },
+      {
+        "individual_id": "t086",
+        "total_images": 11,
+        "train_images": 4,
+        "test_images": 7,
+        "span_years": 4.92,
+        "min_date": "2014-07-11",
+        "max_date": "2019-06-12",
+        "split_date": "2017-12-20"
+      },
+      {
+        "individual_id": "t090",
+        "total_images": 19,
+        "train_images": 11,
+        "test_images": 8,
+        "span_years": 5.94,
+        "min_date": "2014-07-14",
+        "max_date": "2020-06-21",
+        "split_date": "2018-09-09"
+      },
+      {
+        "individual_id": "t092",
+        "total_images": 36,
+        "train_images": 15,
+        "test_images": 21,
+        "span_years": 4.93,
+        "min_date": "2014-07-15",
+        "max_date": "2019-06-20",
+        "split_date": "2017-12-27"
+      },
+      {
+        "individual_id": "t093",
+        "total_images": 13,
+        "train_images": 2,
+        "test_images": 11,
+        "span_years": 6.94,
+        "min_date": "2014-07-15",
+        "max_date": "2021-06-23",
+        "split_date": "2019-05-25"
+      },
+      {
+        "individual_id": "t094",
+        "total_images": 38,
+        "train_images": 22,
+        "test_images": 16,
+        "span_years": 5.94,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-22",
+        "split_date": "2018-09-10"
+      },
+      {
+        "individual_id": "t095",
+        "total_images": 35,
+        "train_images": 14,
+        "test_images": 21,
+        "span_years": 4.93,
+        "min_date": "2014-07-15",
+        "max_date": "2019-06-20",
+        "split_date": "2017-12-27"
+      },
+      {
+        "individual_id": "t096",
+        "total_images": 10,
+        "train_images": 4,
+        "test_images": 6,
+        "span_years": 5.95,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-26",
+        "split_date": "2018-09-13"
+      },
+      {
+        "individual_id": "t099",
+        "total_images": 51,
+        "train_images": 32,
+        "test_images": 19,
+        "span_years": 6.95,
+        "min_date": "2014-07-16",
+        "max_date": "2021-06-26",
+        "split_date": "2019-05-27"
+      },
+      {
+        "individual_id": "t102",
+        "total_images": 48,
+        "train_images": 35,
+        "test_images": 13,
+        "span_years": 6.91,
+        "min_date": "2014-07-29",
+        "max_date": "2021-06-26",
+        "split_date": "2019-05-31"
+      },
+      {
+        "individual_id": "t104",
+        "total_images": 20,
+        "train_images": 7,
+        "test_images": 13,
+        "span_years": 5.92,
+        "min_date": "2014-07-29",
+        "max_date": "2020-06-30",
+        "split_date": "2018-09-20"
+      },
+      {
+        "individual_id": "t108",
+        "total_images": 16,
+        "train_images": 3,
+        "test_images": 13,
+        "span_years": 5.94,
+        "min_date": "2014-07-31",
+        "max_date": "2020-07-07",
+        "split_date": "2018-09-26"
+      },
+      {
+        "individual_id": "t110",
+        "total_images": 68,
+        "train_images": 42,
+        "test_images": 26,
+        "span_years": 4.88,
+        "min_date": "2014-08-02",
+        "max_date": "2019-06-20",
+        "split_date": "2018-01-01"
+      },
+      {
+        "individual_id": "t119",
+        "total_images": 15,
+        "train_images": 6,
+        "test_images": 9,
+        "span_years": 5.16,
+        "min_date": "2015-05-04",
+        "max_date": "2020-07-01",
+        "split_date": "2018-12-14"
+      },
+      {
+        "individual_id": "t121",
+        "total_images": 20,
+        "train_images": 12,
+        "test_images": 8,
+        "span_years": 4.12,
+        "min_date": "2015-05-04",
+        "max_date": "2019-06-17",
+        "split_date": "2018-03-23"
+      },
+      {
+        "individual_id": "t125",
+        "total_images": 17,
+        "train_images": 6,
+        "test_images": 11,
+        "span_years": 6.36,
+        "min_date": "2015-05-07",
+        "max_date": "2021-09-14",
+        "split_date": "2019-10-19"
+      },
+      {
+        "individual_id": "t132",
+        "total_images": 9,
+        "train_images": 3,
+        "test_images": 6,
+        "span_years": 4.09,
+        "min_date": "2015-05-09",
+        "max_date": "2019-06-11",
+        "split_date": "2018-03-20"
+      },
+      {
+        "individual_id": "t139",
+        "total_images": 21,
+        "train_images": 10,
+        "test_images": 11,
+        "span_years": 3.02,
+        "min_date": "2015-06-26",
+        "max_date": "2018-07-02",
+        "split_date": "2017-08-06"
+      },
+      {
+        "individual_id": "t141",
+        "total_images": 42,
+        "train_images": 9,
+        "test_images": 33,
+        "span_years": 5.05,
+        "min_date": "2015-06-26",
+        "max_date": "2020-07-12",
+        "split_date": "2019-01-06"
+      },
+      {
+        "individual_id": "t142",
+        "total_images": 19,
+        "train_images": 4,
+        "test_images": 15,
+        "span_years": 5.0,
+        "min_date": "2015-06-26",
+        "max_date": "2020-06-26",
+        "split_date": "2018-12-26"
+      },
+      {
+        "individual_id": "t157",
+        "total_images": 26,
+        "train_images": 12,
+        "test_images": 14,
+        "span_years": 5.99,
+        "min_date": "2015-06-29",
+        "max_date": "2021-06-24",
+        "split_date": "2019-09-07"
+      },
+      {
+        "individual_id": "t164",
+        "total_images": 10,
+        "train_images": 3,
+        "test_images": 7,
+        "span_years": 3.0,
+        "min_date": "2015-06-30",
+        "max_date": "2018-07-01",
+        "split_date": "2017-08-06"
+      },
+      {
+        "individual_id": "t166",
+        "total_images": 33,
+        "train_images": 17,
+        "test_images": 16,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-13",
+        "split_date": "2018-04-06"
+      },
+      {
+        "individual_id": "t171",
+        "total_images": 36,
+        "train_images": 14,
+        "test_images": 22,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-12",
+        "split_date": "2018-04-05"
+      },
+      {
+        "individual_id": "t172",
+        "total_images": 14,
+        "train_images": 9,
+        "test_images": 5,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-13",
+        "split_date": "2018-04-06"
+      },
+      {
+        "individual_id": "t174",
+        "total_images": 40,
+        "train_images": 32,
+        "test_images": 8,
+        "span_years": 5.99,
+        "min_date": "2015-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-09-08"
+      },
+      {
+        "individual_id": "t175",
+        "total_images": 31,
+        "train_images": 4,
+        "test_images": 27,
+        "span_years": 5.03,
+        "min_date": "2015-06-30",
+        "max_date": "2020-07-12",
+        "split_date": "2019-01-08"
+      },
+      {
+        "individual_id": "t184",
+        "total_images": 14,
+        "train_images": 7,
+        "test_images": 7,
+        "span_years": 3.96,
+        "min_date": "2015-07-01",
+        "max_date": "2019-06-15",
+        "split_date": "2018-04-08"
+      },
+      {
+        "individual_id": "t192",
+        "total_images": 12,
+        "train_images": 7,
+        "test_images": 5,
+        "span_years": 3.94,
+        "min_date": "2015-07-04",
+        "max_date": "2019-06-12",
+        "split_date": "2018-04-07"
+      },
+      {
+        "individual_id": "t197",
+        "total_images": 15,
+        "train_images": 8,
+        "test_images": 7,
+        "span_years": 3.95,
+        "min_date": "2015-07-04",
+        "max_date": "2019-06-18",
+        "split_date": "2018-04-11"
+      },
+      {
+        "individual_id": "t203",
+        "total_images": 32,
+        "train_images": 30,
+        "test_images": 2,
+        "span_years": 4.98,
+        "min_date": "2015-07-07",
+        "max_date": "2020-06-30",
+        "split_date": "2019-01-01"
+      },
+      {
+        "individual_id": "t204",
+        "total_images": 79,
+        "train_images": 67,
+        "test_images": 12,
+        "span_years": 3.93,
+        "min_date": "2015-07-07",
+        "max_date": "2019-06-13",
+        "split_date": "2018-04-08"
+      },
+      {
+        "individual_id": "t213",
+        "total_images": 47,
+        "train_images": 27,
+        "test_images": 20,
+        "span_years": 3.91,
+        "min_date": "2015-07-19",
+        "max_date": "2019-06-17",
+        "split_date": "2018-04-15"
+      },
+      {
+        "individual_id": "t215",
+        "total_images": 19,
+        "train_images": 12,
+        "test_images": 7,
+        "span_years": 5.92,
+        "min_date": "2015-07-22",
+        "max_date": "2021-06-22",
+        "split_date": "2019-09-13"
+      },
+      {
+        "individual_id": "t217",
+        "total_images": 168,
+        "train_images": 116,
+        "test_images": 52,
+        "span_years": 3.07,
+        "min_date": "2015-07-29",
+        "max_date": "2018-08-24",
+        "split_date": "2017-09-21"
+      },
+      {
+        "individual_id": "t221",
+        "total_images": 75,
+        "train_images": 59,
+        "test_images": 16,
+        "span_years": 3.05,
+        "min_date": "2015-08-01",
+        "max_date": "2018-08-21",
+        "split_date": "2017-09-20"
+      },
+      {
+        "individual_id": "t225",
+        "total_images": 32,
+        "train_images": 6,
+        "test_images": 26,
+        "span_years": 4.02,
+        "min_date": "2016-06-21",
+        "max_date": "2020-06-30",
+        "split_date": "2019-04-16"
+      },
+      {
+        "individual_id": "t228",
+        "total_images": 18,
+        "train_images": 8,
+        "test_images": 10,
+        "span_years": 4.0,
+        "min_date": "2016-06-21",
+        "max_date": "2020-06-22",
+        "split_date": "2019-04-11"
+      },
+      {
+        "individual_id": "t231",
+        "total_images": 64,
+        "train_images": 50,
+        "test_images": 14,
+        "span_years": 5.01,
+        "min_date": "2016-06-21",
+        "max_date": "2021-06-25",
+        "split_date": "2019-12-24"
+      },
+      {
+        "individual_id": "t234",
+        "total_images": 40,
+        "train_images": 22,
+        "test_images": 18,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-25",
+        "split_date": "2019-12-25"
+      },
+      {
+        "individual_id": "t235",
+        "total_images": 81,
+        "train_images": 72,
+        "test_images": 9,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-22",
+        "split_date": "2019-12-23"
+      },
+      {
+        "individual_id": "t240",
+        "total_images": 38,
+        "train_images": 14,
+        "test_images": 24,
+        "span_years": 4.04,
+        "min_date": "2016-06-23",
+        "max_date": "2020-07-09",
+        "split_date": "2019-04-23"
+      },
+      {
+        "individual_id": "t241",
+        "total_images": 33,
+        "train_images": 18,
+        "test_images": 15,
+        "span_years": 4.01,
+        "min_date": "2016-06-23",
+        "max_date": "2020-06-26",
+        "split_date": "2019-04-14"
+      },
+      {
+        "individual_id": "t242",
+        "total_images": 37,
+        "train_images": 29,
+        "test_images": 8,
+        "span_years": 4.99,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-22",
+        "split_date": "2019-12-23"
+      },
+      {
+        "individual_id": "t243",
+        "total_images": 182,
+        "train_images": 97,
+        "test_images": 85,
+        "span_years": 5.92,
+        "min_date": "2015-07-25",
+        "max_date": "2021-06-28",
+        "split_date": "2019-09-17"
+      },
+      {
+        "individual_id": "t246",
+        "total_images": 34,
+        "train_images": 13,
+        "test_images": 21,
+        "span_years": 4.05,
+        "min_date": "2016-06-24",
+        "max_date": "2020-07-12",
+        "split_date": "2019-04-26"
+      },
+      {
+        "individual_id": "t254",
+        "total_images": 34,
+        "train_images": 19,
+        "test_images": 15,
+        "span_years": 4.03,
+        "min_date": "2016-06-24",
+        "max_date": "2020-07-05",
+        "split_date": "2019-04-21"
+      },
+      {
+        "individual_id": "t257",
+        "total_images": 42,
+        "train_images": 34,
+        "test_images": 8,
+        "span_years": 4.03,
+        "min_date": "2016-06-30",
+        "max_date": "2020-07-13",
+        "split_date": "2019-04-28"
+      },
+      {
+        "individual_id": "t263",
+        "total_images": 24,
+        "train_images": 11,
+        "test_images": 13,
+        "span_years": 4.01,
+        "min_date": "2016-06-26",
+        "max_date": "2020-06-30",
+        "split_date": "2019-04-18"
+      },
+      {
+        "individual_id": "t266",
+        "total_images": 15,
+        "train_images": 3,
+        "test_images": 12,
+        "span_years": 5.0,
+        "min_date": "2016-06-27",
+        "max_date": "2021-06-28",
+        "split_date": "2019-12-28"
+      },
+      {
+        "individual_id": "t276",
+        "total_images": 22,
+        "train_images": 10,
+        "test_images": 12,
+        "span_years": 3.98,
+        "min_date": "2016-06-28",
+        "max_date": "2020-06-21",
+        "split_date": "2019-04-12"
+      },
+      {
+        "individual_id": "t281",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 4.98,
+        "min_date": "2016-06-29",
+        "max_date": "2021-06-23",
+        "split_date": "2019-12-25"
+      },
+      {
+        "individual_id": "t283",
+        "total_images": 31,
+        "train_images": 20,
+        "test_images": 11,
+        "span_years": 4.02,
+        "min_date": "2016-06-29",
+        "max_date": "2020-07-09",
+        "split_date": "2019-04-25"
+      },
+      {
+        "individual_id": "t286",
+        "total_images": 14,
+        "train_images": 7,
+        "test_images": 7,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-22",
+        "split_date": "2019-04-13"
+      },
+      {
+        "individual_id": "t287",
+        "total_images": 15,
+        "train_images": 6,
+        "test_images": 9,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-23",
+        "split_date": "2019-04-14"
+      },
+      {
+        "individual_id": "t292",
+        "total_images": 30,
+        "train_images": 20,
+        "test_images": 10,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-22",
+        "split_date": "2019-04-13"
+      },
+      {
+        "individual_id": "t295",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 3.97,
+        "min_date": "2016-07-01",
+        "max_date": "2020-06-21",
+        "split_date": "2019-04-13"
+      },
+      {
+        "individual_id": "t298",
+        "total_images": 27,
+        "train_images": 8,
+        "test_images": 19,
+        "span_years": 4.03,
+        "min_date": "2016-07-01",
+        "max_date": "2020-07-12",
+        "split_date": "2019-04-28"
+      },
+      {
+        "individual_id": "t300",
+        "total_images": 22,
+        "train_images": 10,
+        "test_images": 12,
+        "span_years": 4.02,
+        "min_date": "2016-07-02",
+        "max_date": "2020-07-12",
+        "split_date": "2019-04-28"
+      },
+      {
+        "individual_id": "t305",
+        "total_images": 42,
+        "train_images": 31,
+        "test_images": 11,
+        "span_years": 4.02,
+        "min_date": "2016-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2019-04-29"
+      },
+      {
+        "individual_id": "t316",
+        "total_images": 25,
+        "train_images": 6,
+        "test_images": 19,
+        "span_years": 4.0,
+        "min_date": "2016-07-08",
+        "max_date": "2020-07-09",
+        "split_date": "2019-04-28"
+      },
+      {
+        "individual_id": "t319",
+        "total_images": 27,
+        "train_images": 14,
+        "test_images": 13,
+        "span_years": 4.95,
+        "min_date": "2016-07-08",
+        "max_date": "2021-06-22",
+        "split_date": "2019-12-27"
+      },
+      {
+        "individual_id": "t322",
+        "total_images": 69,
+        "train_images": 44,
+        "test_images": 25,
+        "span_years": 4.85,
+        "min_date": "2016-08-15",
+        "max_date": "2021-06-24",
+        "split_date": "2020-01-09"
+      },
+      {
+        "individual_id": "t323",
+        "total_images": 149,
+        "train_images": 81,
+        "test_images": 68,
+        "span_years": 3.87,
+        "min_date": "2016-08-15",
+        "max_date": "2020-06-28",
+        "split_date": "2019-05-01"
+      },
+      {
+        "individual_id": "t328",
+        "total_images": 24,
+        "train_images": 15,
+        "test_images": 9,
+        "span_years": 3.06,
+        "min_date": "2017-06-10",
+        "max_date": "2020-06-30",
+        "split_date": "2019-07-31"
+      },
+      {
+        "individual_id": "t330",
+        "total_images": 17,
+        "train_images": 11,
+        "test_images": 6,
+        "span_years": 3.08,
+        "min_date": "2017-06-10",
+        "max_date": "2020-07-10",
+        "split_date": "2019-08-07"
+      },
+      {
+        "individual_id": "t331",
+        "total_images": 16,
+        "train_images": 7,
+        "test_images": 9,
+        "span_years": 4.04,
+        "min_date": "2017-06-10",
+        "max_date": "2021-06-23",
+        "split_date": "2020-04-07"
+      },
+      {
+        "individual_id": "t333",
+        "total_images": 41,
+        "train_images": 22,
+        "test_images": 19,
+        "span_years": 3.07,
+        "min_date": "2017-06-11",
+        "max_date": "2020-07-07",
+        "split_date": "2019-08-06"
+      },
+      {
+        "individual_id": "t335",
+        "total_images": 19,
+        "train_images": 14,
+        "test_images": 5,
+        "span_years": 4.03,
+        "min_date": "2017-06-11",
+        "max_date": "2021-06-23",
+        "split_date": "2020-04-07"
+      },
+      {
+        "individual_id": "t341",
+        "total_images": 7,
+        "train_images": 3,
+        "test_images": 4,
+        "span_years": 3.06,
+        "min_date": "2017-06-13",
+        "max_date": "2020-07-05",
+        "split_date": "2019-08-05"
+      },
+      {
+        "individual_id": "t347",
+        "total_images": 24,
+        "train_images": 9,
+        "test_images": 15,
+        "span_years": 3.04,
+        "min_date": "2017-06-16",
+        "max_date": "2020-07-03",
+        "split_date": "2019-08-04"
+      },
+      {
+        "individual_id": "t350",
+        "total_images": 25,
+        "train_images": 13,
+        "test_images": 12,
+        "span_years": 3.95,
+        "min_date": "2017-07-15",
+        "max_date": "2021-06-25",
+        "split_date": "2020-04-19"
+      },
+      {
+        "individual_id": "t353",
+        "total_images": 24,
+        "train_images": 9,
+        "test_images": 15,
+        "span_years": 3.94,
+        "min_date": "2017-07-17",
+        "max_date": "2021-06-25",
+        "split_date": "2020-04-20"
+      },
+      {
+        "individual_id": "t354",
+        "total_images": 23,
+        "train_images": 13,
+        "test_images": 10,
+        "span_years": 3.92,
+        "min_date": "2017-07-19",
+        "max_date": "2021-06-21",
+        "split_date": "2020-04-17"
+      }
+    ]
+  },
+  "dataset_B_ge5years": {
+    "config": {
+      "name": "dataset_B_ge5years",
+      "min_years": 5,
+      "label": "≥5年",
+      "split_method": "time"
+    },
+    "individual_count": 38,
+    "total_train_images": 722,
+    "total_test_images": 682,
+    "individual_details": [
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 17,
+        "test_images": 34,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2017-10-25"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 24,
+        "test_images": 10,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-10-27"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 19,
+        "test_images": 12,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2017-01-26"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 33,
+        "test_images": 16,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2017-03-29"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 16,
+        "test_images": 24,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2017-02-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 30,
+        "test_images": 33,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-02-12"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 34,
+        "test_images": 42,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2018-10-18"
+      },
+      {
+        "individual_id": "t035",
+        "total_images": 30,
+        "train_images": 13,
+        "test_images": 17,
+        "span_years": 5.95,
+        "min_date": "2012-07-11",
+        "max_date": "2018-06-25",
+        "split_date": "2016-09-11"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 14,
+        "test_images": 20,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2018-02-16"
+      },
+      {
+        "individual_id": "t043",
+        "total_images": 26,
+        "train_images": 22,
+        "test_images": 4,
+        "span_years": 5.96,
+        "min_date": "2012-07-17",
+        "max_date": "2018-07-02",
+        "split_date": "2016-09-17"
+      },
+      {
+        "individual_id": "t052",
+        "total_images": 18,
+        "train_images": 6,
+        "test_images": 12,
+        "span_years": 5.02,
+        "min_date": "2013-06-24",
+        "max_date": "2018-07-03",
+        "split_date": "2016-12-30"
+      },
+      {
+        "individual_id": "t062",
+        "total_images": 34,
+        "train_images": 22,
+        "test_images": 12,
+        "span_years": 5.93,
+        "min_date": "2013-07-10",
+        "max_date": "2019-06-15",
+        "split_date": "2017-09-03"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 27,
+        "test_images": 24,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-02-08"
+      },
+      {
+        "individual_id": "t068",
+        "total_images": 28,
+        "train_images": 15,
+        "test_images": 13,
+        "span_years": 6.94,
+        "min_date": "2013-07-25",
+        "max_date": "2020-07-04",
+        "split_date": "2018-06-04"
+      },
+      {
+        "individual_id": "t070",
+        "total_images": 21,
+        "train_images": 15,
+        "test_images": 6,
+        "span_years": 6.91,
+        "min_date": "2013-07-30",
+        "max_date": "2020-06-27",
+        "split_date": "2018-06-01"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 13,
+        "test_images": 31,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2019-02-12"
+      },
+      {
+        "individual_id": "t076",
+        "total_images": 31,
+        "train_images": 19,
+        "test_images": 12,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2018-09-06"
+      },
+      {
+        "individual_id": "t077",
+        "total_images": 15,
+        "train_images": 9,
+        "test_images": 6,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2018-09-06"
+      },
+      {
+        "individual_id": "t085",
+        "total_images": 18,
+        "train_images": 4,
+        "test_images": 14,
+        "span_years": 6.99,
+        "min_date": "2014-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-05-22"
+      },
+      {
+        "individual_id": "t090",
+        "total_images": 19,
+        "train_images": 11,
+        "test_images": 8,
+        "span_years": 5.94,
+        "min_date": "2014-07-14",
+        "max_date": "2020-06-21",
+        "split_date": "2018-09-09"
+      },
+      {
+        "individual_id": "t093",
+        "total_images": 13,
+        "train_images": 2,
+        "test_images": 11,
+        "span_years": 6.94,
+        "min_date": "2014-07-15",
+        "max_date": "2021-06-23",
+        "split_date": "2019-05-25"
+      },
+      {
+        "individual_id": "t094",
+        "total_images": 38,
+        "train_images": 22,
+        "test_images": 16,
+        "span_years": 5.94,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-22",
+        "split_date": "2018-09-10"
+      },
+      {
+        "individual_id": "t096",
+        "total_images": 10,
+        "train_images": 4,
+        "test_images": 6,
+        "span_years": 5.95,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-26",
+        "split_date": "2018-09-13"
+      },
+      {
+        "individual_id": "t099",
+        "total_images": 51,
+        "train_images": 32,
+        "test_images": 19,
+        "span_years": 6.95,
+        "min_date": "2014-07-16",
+        "max_date": "2021-06-26",
+        "split_date": "2019-05-27"
+      },
+      {
+        "individual_id": "t102",
+        "total_images": 48,
+        "train_images": 35,
+        "test_images": 13,
+        "span_years": 6.91,
+        "min_date": "2014-07-29",
+        "max_date": "2021-06-26",
+        "split_date": "2019-05-31"
+      },
+      {
+        "individual_id": "t104",
+        "total_images": 20,
+        "train_images": 7,
+        "test_images": 13,
+        "span_years": 5.92,
+        "min_date": "2014-07-29",
+        "max_date": "2020-06-30",
+        "split_date": "2018-09-20"
+      },
+      {
+        "individual_id": "t108",
+        "total_images": 16,
+        "train_images": 3,
+        "test_images": 13,
+        "span_years": 5.94,
+        "min_date": "2014-07-31",
+        "max_date": "2020-07-07",
+        "split_date": "2018-09-26"
+      },
+      {
+        "individual_id": "t119",
+        "total_images": 15,
+        "train_images": 6,
+        "test_images": 9,
+        "span_years": 5.16,
+        "min_date": "2015-05-04",
+        "max_date": "2020-07-01",
+        "split_date": "2018-12-14"
+      },
+      {
+        "individual_id": "t125",
+        "total_images": 17,
+        "train_images": 6,
+        "test_images": 11,
+        "span_years": 6.36,
+        "min_date": "2015-05-07",
+        "max_date": "2021-09-14",
+        "split_date": "2019-10-19"
+      },
+      {
+        "individual_id": "t141",
+        "total_images": 42,
+        "train_images": 9,
+        "test_images": 33,
+        "span_years": 5.05,
+        "min_date": "2015-06-26",
+        "max_date": "2020-07-12",
+        "split_date": "2019-01-06"
+      },
+      {
+        "individual_id": "t142",
+        "total_images": 19,
+        "train_images": 4,
+        "test_images": 15,
+        "span_years": 5.0,
+        "min_date": "2015-06-26",
+        "max_date": "2020-06-26",
+        "split_date": "2018-12-26"
+      },
+      {
+        "individual_id": "t157",
+        "total_images": 26,
+        "train_images": 12,
+        "test_images": 14,
+        "span_years": 5.99,
+        "min_date": "2015-06-29",
+        "max_date": "2021-06-24",
+        "split_date": "2019-09-07"
+      },
+      {
+        "individual_id": "t174",
+        "total_images": 40,
+        "train_images": 32,
+        "test_images": 8,
+        "span_years": 5.99,
+        "min_date": "2015-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-09-08"
+      },
+      {
+        "individual_id": "t175",
+        "total_images": 31,
+        "train_images": 4,
+        "test_images": 27,
+        "span_years": 5.03,
+        "min_date": "2015-06-30",
+        "max_date": "2020-07-12",
+        "split_date": "2019-01-08"
+      },
+      {
+        "individual_id": "t215",
+        "total_images": 19,
+        "train_images": 12,
+        "test_images": 7,
+        "span_years": 5.92,
+        "min_date": "2015-07-22",
+        "max_date": "2021-06-22",
+        "split_date": "2019-09-13"
+      },
+      {
+        "individual_id": "t231",
+        "total_images": 64,
+        "train_images": 50,
+        "test_images": 14,
+        "span_years": 5.01,
+        "min_date": "2016-06-21",
+        "max_date": "2021-06-25",
+        "split_date": "2019-12-24"
+      },
+      {
+        "individual_id": "t234",
+        "total_images": 40,
+        "train_images": 22,
+        "test_images": 18,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-25",
+        "split_date": "2019-12-25"
+      },
+      {
+        "individual_id": "t243",
+        "total_images": 182,
+        "train_images": 97,
+        "test_images": 85,
+        "span_years": 5.92,
+        "min_date": "2015-07-25",
+        "max_date": "2021-06-28",
+        "split_date": "2019-09-17"
+      }
+    ]
+  },
+  "dataset_C_ge7years": {
+    "config": {
+      "name": "dataset_C_ge7years",
+      "min_years": 7,
+      "label": "≥7年",
+      "split_method": "time"
+    },
+    "individual_count": 10,
+    "total_train_images": 227,
+    "total_test_images": 246,
+    "individual_details": [
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 17,
+        "test_images": 34,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2017-10-25"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 24,
+        "test_images": 10,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-10-27"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 19,
+        "test_images": 12,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2017-01-26"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 33,
+        "test_images": 16,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2017-03-29"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 16,
+        "test_images": 24,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2017-02-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 30,
+        "test_images": 33,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-02-12"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 34,
+        "test_images": 42,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2018-10-18"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 14,
+        "test_images": 20,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2018-02-16"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 27,
+        "test_images": 24,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-02-08"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 13,
+        "test_images": 31,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2019-02-12"
+      }
+    ]
+  },
+  "dataset_D_ge3years_count": {
+    "config": {
+      "name": "dataset_D_ge3years_count",
+      "min_years": 3,
+      "label": "≥3年(数量7:3)",
+      "split_method": "count"
+    },
+    "individual_count": 108,
+    "total_train_images": 2620,
+    "total_test_images": 1194,
+    "individual_details": [
+      {
+        "individual_id": "t001",
+        "total_images": 22,
+        "train_images": 15,
+        "test_images": 7,
+        "span_years": 4.03,
+        "min_date": "2010-07-02",
+        "max_date": "2014-07-14",
+        "split_date": "2014-07-14"
+      },
+      {
+        "individual_id": "t004",
+        "total_images": 54,
+        "train_images": 37,
+        "test_images": 17,
+        "span_years": 3.01,
+        "min_date": "2010-07-10",
+        "max_date": "2013-07-14",
+        "split_date": "2011-07-25"
+      },
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-01"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-06-15"
+      },
+      {
+        "individual_id": "t013",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 4.97,
+        "min_date": "2011-07-10",
+        "max_date": "2016-06-29",
+        "split_date": "2016-06-29"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t015",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 4.96,
+        "min_date": "2011-07-10",
+        "max_date": "2016-06-26",
+        "split_date": "2016-06-26"
+      },
+      {
+        "individual_id": "t020",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 3.96,
+        "min_date": "2011-07-25",
+        "max_date": "2015-07-11",
+        "split_date": "2015-07-08"
+      },
+      {
+        "individual_id": "t022",
+        "total_images": 20,
+        "train_images": 14,
+        "test_images": 6,
+        "span_years": 4.94,
+        "min_date": "2011-07-25",
+        "max_date": "2016-07-02",
+        "split_date": "2016-06-30"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 34,
+        "test_images": 15,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2019-09-01"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2018-08-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 44,
+        "test_images": 19,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-07-06"
+      },
+      {
+        "individual_id": "t029",
+        "total_images": 12,
+        "train_images": 8,
+        "test_images": 4,
+        "span_years": 3.99,
+        "min_date": "2012-07-05",
+        "max_date": "2016-07-01",
+        "split_date": "2016-07-01"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 53,
+        "test_images": 23,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2019-09-02"
+      },
+      {
+        "individual_id": "t034",
+        "total_images": 26,
+        "train_images": 18,
+        "test_images": 8,
+        "span_years": 3.95,
+        "min_date": "2012-07-10",
+        "max_date": "2016-06-23",
+        "split_date": "2016-06-23"
+      },
+      {
+        "individual_id": "t035",
+        "total_images": 30,
+        "train_images": 21,
+        "test_images": 9,
+        "span_years": 5.95,
+        "min_date": "2012-07-11",
+        "max_date": "2018-06-25",
+        "split_date": "2018-06-23"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t040",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 3.01,
+        "min_date": "2012-07-12",
+        "max_date": "2015-07-19",
+        "split_date": "2015-06-30"
+      },
+      {
+        "individual_id": "t043",
+        "total_images": 26,
+        "train_images": 18,
+        "test_images": 8,
+        "span_years": 5.96,
+        "min_date": "2012-07-17",
+        "max_date": "2018-07-02",
+        "split_date": "2016-07-02"
+      },
+      {
+        "individual_id": "t048",
+        "total_images": 116,
+        "train_images": 81,
+        "test_images": 35,
+        "span_years": 4.89,
+        "min_date": "2012-07-25",
+        "max_date": "2017-06-16",
+        "split_date": "2016-09-12"
+      },
+      {
+        "individual_id": "t052",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 5.02,
+        "min_date": "2013-06-24",
+        "max_date": "2018-07-03",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t062",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 5.93,
+        "min_date": "2013-07-10",
+        "max_date": "2019-06-15",
+        "split_date": "2019-06-12"
+      },
+      {
+        "individual_id": "t063",
+        "total_images": 60,
+        "train_images": 42,
+        "test_images": 18,
+        "span_years": 3.0,
+        "min_date": "2013-07-10",
+        "max_date": "2016-07-11",
+        "split_date": "2016-07-01"
+      },
+      {
+        "individual_id": "t064",
+        "total_images": 22,
+        "train_images": 15,
+        "test_images": 7,
+        "span_years": 4.02,
+        "min_date": "2013-07-12",
+        "max_date": "2017-07-19",
+        "split_date": "2017-07-19"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-06-15"
+      },
+      {
+        "individual_id": "t068",
+        "total_images": 28,
+        "train_images": 19,
+        "test_images": 9,
+        "span_years": 6.94,
+        "min_date": "2013-07-25",
+        "max_date": "2020-07-04",
+        "split_date": "2020-07-04"
+      },
+      {
+        "individual_id": "t069",
+        "total_images": 16,
+        "train_images": 11,
+        "test_images": 5,
+        "span_years": 4.91,
+        "min_date": "2013-07-25",
+        "max_date": "2018-06-21",
+        "split_date": "2016-07-08"
+      },
+      {
+        "individual_id": "t070",
+        "total_images": 21,
+        "train_images": 14,
+        "test_images": 7,
+        "span_years": 6.91,
+        "min_date": "2013-07-30",
+        "max_date": "2020-06-27",
+        "split_date": "2016-07-09"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 30,
+        "test_images": 14,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2021-06-27"
+      },
+      {
+        "individual_id": "t074",
+        "total_images": 13,
+        "train_images": 9,
+        "test_images": 4,
+        "span_years": 3.78,
+        "min_date": "2013-09-01",
+        "max_date": "2017-06-12",
+        "split_date": "2017-06-12"
+      },
+      {
+        "individual_id": "t075",
+        "total_images": 29,
+        "train_images": 20,
+        "test_images": 9,
+        "span_years": 4.02,
+        "min_date": "2014-06-25",
+        "max_date": "2018-07-03",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t076",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2020-06-24"
+      },
+      {
+        "individual_id": "t077",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2020-06-24"
+      },
+      {
+        "individual_id": "t080",
+        "total_images": 13,
+        "train_images": 9,
+        "test_images": 4,
+        "span_years": 4.96,
+        "min_date": "2014-06-28",
+        "max_date": "2019-06-13",
+        "split_date": "2019-06-13"
+      },
+      {
+        "individual_id": "t085",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 6.99,
+        "min_date": "2014-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-23"
+      },
+      {
+        "individual_id": "t086",
+        "total_images": 11,
+        "train_images": 7,
+        "test_images": 4,
+        "span_years": 4.92,
+        "min_date": "2014-07-11",
+        "max_date": "2019-06-12",
+        "split_date": "2019-06-12"
+      },
+      {
+        "individual_id": "t090",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.94,
+        "min_date": "2014-07-14",
+        "max_date": "2020-06-21",
+        "split_date": "2020-06-21"
+      },
+      {
+        "individual_id": "t092",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 4.93,
+        "min_date": "2014-07-15",
+        "max_date": "2019-06-20",
+        "split_date": "2018-06-23"
+      },
+      {
+        "individual_id": "t093",
+        "total_images": 13,
+        "train_images": 9,
+        "test_images": 4,
+        "span_years": 6.94,
+        "min_date": "2014-07-15",
+        "max_date": "2021-06-23",
+        "split_date": "2021-06-23"
+      },
+      {
+        "individual_id": "t094",
+        "total_images": 38,
+        "train_images": 26,
+        "test_images": 12,
+        "span_years": 5.94,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-22",
+        "split_date": "2020-06-21"
+      },
+      {
+        "individual_id": "t095",
+        "total_images": 35,
+        "train_images": 24,
+        "test_images": 11,
+        "span_years": 4.93,
+        "min_date": "2014-07-15",
+        "max_date": "2019-06-20",
+        "split_date": "2019-06-17"
+      },
+      {
+        "individual_id": "t096",
+        "total_images": 10,
+        "train_images": 7,
+        "test_images": 3,
+        "span_years": 5.95,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-26",
+        "split_date": "2020-06-26"
+      },
+      {
+        "individual_id": "t099",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 6.95,
+        "min_date": "2014-07-16",
+        "max_date": "2021-06-26",
+        "split_date": "2019-06-20"
+      },
+      {
+        "individual_id": "t102",
+        "total_images": 48,
+        "train_images": 33,
+        "test_images": 15,
+        "span_years": 6.91,
+        "min_date": "2014-07-29",
+        "max_date": "2021-06-26",
+        "split_date": "2018-07-02"
+      },
+      {
+        "individual_id": "t104",
+        "total_images": 20,
+        "train_images": 14,
+        "test_images": 6,
+        "span_years": 5.92,
+        "min_date": "2014-07-29",
+        "max_date": "2020-06-30",
+        "split_date": "2020-06-30"
+      },
+      {
+        "individual_id": "t108",
+        "total_images": 16,
+        "train_images": 11,
+        "test_images": 5,
+        "span_years": 5.94,
+        "min_date": "2014-07-31",
+        "max_date": "2020-07-07",
+        "split_date": "2020-07-07"
+      },
+      {
+        "individual_id": "t110",
+        "total_images": 68,
+        "train_images": 47,
+        "test_images": 21,
+        "span_years": 4.88,
+        "min_date": "2014-08-02",
+        "max_date": "2019-06-20",
+        "split_date": "2018-07-06"
+      },
+      {
+        "individual_id": "t119",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 5.16,
+        "min_date": "2015-05-04",
+        "max_date": "2020-07-01",
+        "split_date": "2020-07-01"
+      },
+      {
+        "individual_id": "t121",
+        "total_images": 20,
+        "train_images": 14,
+        "test_images": 6,
+        "span_years": 4.12,
+        "min_date": "2015-05-04",
+        "max_date": "2019-06-17",
+        "split_date": "2019-06-17"
+      },
+      {
+        "individual_id": "t125",
+        "total_images": 17,
+        "train_images": 11,
+        "test_images": 6,
+        "span_years": 6.36,
+        "min_date": "2015-05-07",
+        "max_date": "2021-09-14",
+        "split_date": "2021-09-14"
+      },
+      {
+        "individual_id": "t132",
+        "total_images": 9,
+        "train_images": 6,
+        "test_images": 3,
+        "span_years": 4.09,
+        "min_date": "2015-05-09",
+        "max_date": "2019-06-11",
+        "split_date": "2019-06-11"
+      },
+      {
+        "individual_id": "t139",
+        "total_images": 21,
+        "train_images": 14,
+        "test_images": 7,
+        "span_years": 3.02,
+        "min_date": "2015-06-26",
+        "max_date": "2018-07-02",
+        "split_date": "2018-07-02"
+      },
+      {
+        "individual_id": "t141",
+        "total_images": 42,
+        "train_images": 29,
+        "test_images": 13,
+        "span_years": 5.05,
+        "min_date": "2015-06-26",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t142",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.0,
+        "min_date": "2015-06-26",
+        "max_date": "2020-06-26",
+        "split_date": "2020-06-26"
+      },
+      {
+        "individual_id": "t157",
+        "total_images": 26,
+        "train_images": 18,
+        "test_images": 8,
+        "span_years": 5.99,
+        "min_date": "2015-06-29",
+        "max_date": "2021-06-24",
+        "split_date": "2021-06-24"
+      },
+      {
+        "individual_id": "t164",
+        "total_images": 10,
+        "train_images": 7,
+        "test_images": 3,
+        "span_years": 3.0,
+        "min_date": "2015-06-30",
+        "max_date": "2018-07-01",
+        "split_date": "2018-07-01"
+      },
+      {
+        "individual_id": "t166",
+        "total_images": 33,
+        "train_images": 23,
+        "test_images": 10,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-13",
+        "split_date": "2019-06-10"
+      },
+      {
+        "individual_id": "t171",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-12",
+        "split_date": "2018-07-05"
+      },
+      {
+        "individual_id": "t172",
+        "total_images": 14,
+        "train_images": 9,
+        "test_images": 5,
+        "span_years": 3.95,
+        "min_date": "2015-06-30",
+        "max_date": "2019-06-13",
+        "split_date": "2015-06-30"
+      },
+      {
+        "individual_id": "t174",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 5.99,
+        "min_date": "2015-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-06-13"
+      },
+      {
+        "individual_id": "t175",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 5.03,
+        "min_date": "2015-06-30",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t184",
+        "total_images": 14,
+        "train_images": 9,
+        "test_images": 5,
+        "span_years": 3.96,
+        "min_date": "2015-07-01",
+        "max_date": "2019-06-15",
+        "split_date": "2019-06-15"
+      },
+      {
+        "individual_id": "t192",
+        "total_images": 12,
+        "train_images": 8,
+        "test_images": 4,
+        "span_years": 3.94,
+        "min_date": "2015-07-04",
+        "max_date": "2019-06-12",
+        "split_date": "2019-06-12"
+      },
+      {
+        "individual_id": "t197",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 3.95,
+        "min_date": "2015-07-04",
+        "max_date": "2019-06-18",
+        "split_date": "2019-06-18"
+      },
+      {
+        "individual_id": "t203",
+        "total_images": 32,
+        "train_images": 22,
+        "test_images": 10,
+        "span_years": 4.98,
+        "min_date": "2015-07-07",
+        "max_date": "2020-06-30",
+        "split_date": "2015-07-08"
+      },
+      {
+        "individual_id": "t204",
+        "total_images": 79,
+        "train_images": 55,
+        "test_images": 24,
+        "span_years": 3.93,
+        "min_date": "2015-07-07",
+        "max_date": "2019-06-13",
+        "split_date": "2016-07-11"
+      },
+      {
+        "individual_id": "t213",
+        "total_images": 47,
+        "train_images": 32,
+        "test_images": 15,
+        "span_years": 3.91,
+        "min_date": "2015-07-19",
+        "max_date": "2019-06-17",
+        "split_date": "2019-06-12"
+      },
+      {
+        "individual_id": "t215",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.92,
+        "min_date": "2015-07-22",
+        "max_date": "2021-06-22",
+        "split_date": "2021-06-22"
+      },
+      {
+        "individual_id": "t217",
+        "total_images": 168,
+        "train_images": 117,
+        "test_images": 51,
+        "span_years": 3.07,
+        "min_date": "2015-07-29",
+        "max_date": "2018-08-24",
+        "split_date": "2018-06-22"
+      },
+      {
+        "individual_id": "t221",
+        "total_images": 75,
+        "train_images": 52,
+        "test_images": 23,
+        "span_years": 3.05,
+        "min_date": "2015-08-01",
+        "max_date": "2018-08-21",
+        "split_date": "2017-07-20"
+      },
+      {
+        "individual_id": "t225",
+        "total_images": 32,
+        "train_images": 22,
+        "test_images": 10,
+        "span_years": 4.02,
+        "min_date": "2016-06-21",
+        "max_date": "2020-06-30",
+        "split_date": "2019-06-20"
+      },
+      {
+        "individual_id": "t228",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 4.0,
+        "min_date": "2016-06-21",
+        "max_date": "2020-06-22",
+        "split_date": "2020-06-22"
+      },
+      {
+        "individual_id": "t231",
+        "total_images": 64,
+        "train_images": 44,
+        "test_images": 20,
+        "span_years": 5.01,
+        "min_date": "2016-06-21",
+        "max_date": "2021-06-25",
+        "split_date": "2019-06-19"
+      },
+      {
+        "individual_id": "t234",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-24"
+      },
+      {
+        "individual_id": "t235",
+        "total_images": 81,
+        "train_images": 56,
+        "test_images": 25,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-22",
+        "split_date": "2019-09-01"
+      },
+      {
+        "individual_id": "t240",
+        "total_images": 38,
+        "train_images": 26,
+        "test_images": 12,
+        "span_years": 4.04,
+        "min_date": "2016-06-23",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-09"
+      },
+      {
+        "individual_id": "t241",
+        "total_images": 33,
+        "train_images": 23,
+        "test_images": 10,
+        "span_years": 4.01,
+        "min_date": "2016-06-23",
+        "max_date": "2020-06-26",
+        "split_date": "2019-06-13"
+      },
+      {
+        "individual_id": "t242",
+        "total_images": 37,
+        "train_images": 25,
+        "test_images": 12,
+        "span_years": 4.99,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-22",
+        "split_date": "2019-06-20"
+      },
+      {
+        "individual_id": "t243",
+        "total_images": 182,
+        "train_images": 127,
+        "test_images": 55,
+        "span_years": 5.92,
+        "min_date": "2015-07-25",
+        "max_date": "2021-06-28",
+        "split_date": "2020-07-15"
+      },
+      {
+        "individual_id": "t246",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 4.05,
+        "min_date": "2016-06-24",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t254",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 4.03,
+        "min_date": "2016-06-24",
+        "max_date": "2020-07-05",
+        "split_date": "2020-07-05"
+      },
+      {
+        "individual_id": "t257",
+        "total_images": 42,
+        "train_images": 29,
+        "test_images": 13,
+        "span_years": 4.03,
+        "min_date": "2016-06-30",
+        "max_date": "2020-07-13",
+        "split_date": "2016-07-10"
+      },
+      {
+        "individual_id": "t263",
+        "total_images": 24,
+        "train_images": 16,
+        "test_images": 8,
+        "span_years": 4.01,
+        "min_date": "2016-06-26",
+        "max_date": "2020-06-30",
+        "split_date": "2020-06-30"
+      },
+      {
+        "individual_id": "t266",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 5.0,
+        "min_date": "2016-06-27",
+        "max_date": "2021-06-28",
+        "split_date": "2021-06-28"
+      },
+      {
+        "individual_id": "t276",
+        "total_images": 22,
+        "train_images": 15,
+        "test_images": 7,
+        "span_years": 3.98,
+        "min_date": "2016-06-28",
+        "max_date": "2020-06-21",
+        "split_date": "2020-06-21"
+      },
+      {
+        "individual_id": "t281",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 4.98,
+        "min_date": "2016-06-29",
+        "max_date": "2021-06-23",
+        "split_date": "2018-06-23"
+      },
+      {
+        "individual_id": "t283",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 4.02,
+        "min_date": "2016-06-29",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-08"
+      },
+      {
+        "individual_id": "t286",
+        "total_images": 14,
+        "train_images": 9,
+        "test_images": 5,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-22",
+        "split_date": "2020-06-22"
+      },
+      {
+        "individual_id": "t287",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-23",
+        "split_date": "2020-06-23"
+      },
+      {
+        "individual_id": "t292",
+        "total_images": 30,
+        "train_images": 21,
+        "test_images": 9,
+        "span_years": 3.98,
+        "min_date": "2016-06-30",
+        "max_date": "2020-06-22",
+        "split_date": "2020-06-22"
+      },
+      {
+        "individual_id": "t295",
+        "total_images": 36,
+        "train_images": 25,
+        "test_images": 11,
+        "span_years": 3.97,
+        "min_date": "2016-07-01",
+        "max_date": "2020-06-21",
+        "split_date": "2016-07-06"
+      },
+      {
+        "individual_id": "t298",
+        "total_images": 27,
+        "train_images": 18,
+        "test_images": 9,
+        "span_years": 4.03,
+        "min_date": "2016-07-01",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t300",
+        "total_images": 22,
+        "train_images": 15,
+        "test_images": 7,
+        "span_years": 4.02,
+        "min_date": "2016-07-02",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t305",
+        "total_images": 42,
+        "train_images": 29,
+        "test_images": 13,
+        "span_years": 4.02,
+        "min_date": "2016-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2018-06-24"
+      },
+      {
+        "individual_id": "t316",
+        "total_images": 25,
+        "train_images": 17,
+        "test_images": 8,
+        "span_years": 4.0,
+        "min_date": "2016-07-08",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-09"
+      },
+      {
+        "individual_id": "t319",
+        "total_images": 27,
+        "train_images": 18,
+        "test_images": 9,
+        "span_years": 4.95,
+        "min_date": "2016-07-08",
+        "max_date": "2021-06-22",
+        "split_date": "2021-06-22"
+      },
+      {
+        "individual_id": "t322",
+        "total_images": 69,
+        "train_images": 48,
+        "test_images": 21,
+        "span_years": 4.85,
+        "min_date": "2016-08-15",
+        "max_date": "2021-06-24",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t323",
+        "total_images": 149,
+        "train_images": 104,
+        "test_images": 45,
+        "span_years": 3.87,
+        "min_date": "2016-08-15",
+        "max_date": "2020-06-28",
+        "split_date": "2019-09-01"
+      },
+      {
+        "individual_id": "t328",
+        "total_images": 24,
+        "train_images": 16,
+        "test_images": 8,
+        "span_years": 3.06,
+        "min_date": "2017-06-10",
+        "max_date": "2020-06-30",
+        "split_date": "2020-06-30"
+      },
+      {
+        "individual_id": "t330",
+        "total_images": 17,
+        "train_images": 11,
+        "test_images": 6,
+        "span_years": 3.08,
+        "min_date": "2017-06-10",
+        "max_date": "2020-07-10",
+        "split_date": "2017-06-10"
+      },
+      {
+        "individual_id": "t331",
+        "total_images": 16,
+        "train_images": 11,
+        "test_images": 5,
+        "span_years": 4.04,
+        "min_date": "2017-06-10",
+        "max_date": "2021-06-23",
+        "split_date": "2021-06-23"
+      },
+      {
+        "individual_id": "t333",
+        "total_images": 41,
+        "train_images": 28,
+        "test_images": 13,
+        "span_years": 3.07,
+        "min_date": "2017-06-11",
+        "max_date": "2020-07-07",
+        "split_date": "2020-07-07"
+      },
+      {
+        "individual_id": "t335",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 4.03,
+        "min_date": "2017-06-11",
+        "max_date": "2021-06-23",
+        "split_date": "2017-07-17"
+      },
+      {
+        "individual_id": "t341",
+        "total_images": 7,
+        "train_images": 4,
+        "test_images": 3,
+        "span_years": 3.06,
+        "min_date": "2017-06-13",
+        "max_date": "2020-07-05",
+        "split_date": "2020-07-05"
+      },
+      {
+        "individual_id": "t347",
+        "total_images": 24,
+        "train_images": 16,
+        "test_images": 8,
+        "span_years": 3.04,
+        "min_date": "2017-06-16",
+        "max_date": "2020-07-03",
+        "split_date": "2020-07-03"
+      },
+      {
+        "individual_id": "t350",
+        "total_images": 25,
+        "train_images": 17,
+        "test_images": 8,
+        "span_years": 3.95,
+        "min_date": "2017-07-15",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-24"
+      },
+      {
+        "individual_id": "t353",
+        "total_images": 24,
+        "train_images": 16,
+        "test_images": 8,
+        "span_years": 3.94,
+        "min_date": "2017-07-17",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-25"
+      },
+      {
+        "individual_id": "t354",
+        "total_images": 23,
+        "train_images": 16,
+        "test_images": 7,
+        "span_years": 3.92,
+        "min_date": "2017-07-19",
+        "max_date": "2021-06-21",
+        "split_date": "2021-06-21"
+      }
+    ]
+  },
+  "dataset_E_ge5years_count": {
+    "config": {
+      "name": "dataset_E_ge5years_count",
+      "min_years": 5,
+      "label": "≥5年(数量7:3)",
+      "split_method": "count"
+    },
+    "individual_count": 38,
+    "total_train_images": 966,
+    "total_test_images": 438,
+    "individual_details": [
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-01"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-06-15"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 34,
+        "test_images": 15,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2019-09-01"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2018-08-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 44,
+        "test_images": 19,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-07-06"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 53,
+        "test_images": 23,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2019-09-02"
+      },
+      {
+        "individual_id": "t035",
+        "total_images": 30,
+        "train_images": 21,
+        "test_images": 9,
+        "span_years": 5.95,
+        "min_date": "2012-07-11",
+        "max_date": "2018-06-25",
+        "split_date": "2018-06-23"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t043",
+        "total_images": 26,
+        "train_images": 18,
+        "test_images": 8,
+        "span_years": 5.96,
+        "min_date": "2012-07-17",
+        "max_date": "2018-07-02",
+        "split_date": "2016-07-02"
+      },
+      {
+        "individual_id": "t052",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 5.02,
+        "min_date": "2013-06-24",
+        "max_date": "2018-07-03",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t062",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 5.93,
+        "min_date": "2013-07-10",
+        "max_date": "2019-06-15",
+        "split_date": "2019-06-12"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-06-15"
+      },
+      {
+        "individual_id": "t068",
+        "total_images": 28,
+        "train_images": 19,
+        "test_images": 9,
+        "span_years": 6.94,
+        "min_date": "2013-07-25",
+        "max_date": "2020-07-04",
+        "split_date": "2020-07-04"
+      },
+      {
+        "individual_id": "t070",
+        "total_images": 21,
+        "train_images": 14,
+        "test_images": 7,
+        "span_years": 6.91,
+        "min_date": "2013-07-30",
+        "max_date": "2020-06-27",
+        "split_date": "2016-07-09"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 30,
+        "test_images": 14,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2021-06-27"
+      },
+      {
+        "individual_id": "t076",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2020-06-24"
+      },
+      {
+        "individual_id": "t077",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 6.0,
+        "min_date": "2014-06-25",
+        "max_date": "2020-06-24",
+        "split_date": "2020-06-24"
+      },
+      {
+        "individual_id": "t085",
+        "total_images": 18,
+        "train_images": 12,
+        "test_images": 6,
+        "span_years": 6.99,
+        "min_date": "2014-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-23"
+      },
+      {
+        "individual_id": "t090",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.94,
+        "min_date": "2014-07-14",
+        "max_date": "2020-06-21",
+        "split_date": "2020-06-21"
+      },
+      {
+        "individual_id": "t093",
+        "total_images": 13,
+        "train_images": 9,
+        "test_images": 4,
+        "span_years": 6.94,
+        "min_date": "2014-07-15",
+        "max_date": "2021-06-23",
+        "split_date": "2021-06-23"
+      },
+      {
+        "individual_id": "t094",
+        "total_images": 38,
+        "train_images": 26,
+        "test_images": 12,
+        "span_years": 5.94,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-22",
+        "split_date": "2020-06-21"
+      },
+      {
+        "individual_id": "t096",
+        "total_images": 10,
+        "train_images": 7,
+        "test_images": 3,
+        "span_years": 5.95,
+        "min_date": "2014-07-15",
+        "max_date": "2020-06-26",
+        "split_date": "2020-06-26"
+      },
+      {
+        "individual_id": "t099",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 6.95,
+        "min_date": "2014-07-16",
+        "max_date": "2021-06-26",
+        "split_date": "2019-06-20"
+      },
+      {
+        "individual_id": "t102",
+        "total_images": 48,
+        "train_images": 33,
+        "test_images": 15,
+        "span_years": 6.91,
+        "min_date": "2014-07-29",
+        "max_date": "2021-06-26",
+        "split_date": "2018-07-02"
+      },
+      {
+        "individual_id": "t104",
+        "total_images": 20,
+        "train_images": 14,
+        "test_images": 6,
+        "span_years": 5.92,
+        "min_date": "2014-07-29",
+        "max_date": "2020-06-30",
+        "split_date": "2020-06-30"
+      },
+      {
+        "individual_id": "t108",
+        "total_images": 16,
+        "train_images": 11,
+        "test_images": 5,
+        "span_years": 5.94,
+        "min_date": "2014-07-31",
+        "max_date": "2020-07-07",
+        "split_date": "2020-07-07"
+      },
+      {
+        "individual_id": "t119",
+        "total_images": 15,
+        "train_images": 10,
+        "test_images": 5,
+        "span_years": 5.16,
+        "min_date": "2015-05-04",
+        "max_date": "2020-07-01",
+        "split_date": "2020-07-01"
+      },
+      {
+        "individual_id": "t125",
+        "total_images": 17,
+        "train_images": 11,
+        "test_images": 6,
+        "span_years": 6.36,
+        "min_date": "2015-05-07",
+        "max_date": "2021-09-14",
+        "split_date": "2021-09-14"
+      },
+      {
+        "individual_id": "t141",
+        "total_images": 42,
+        "train_images": 29,
+        "test_images": 13,
+        "span_years": 5.05,
+        "min_date": "2015-06-26",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t142",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.0,
+        "min_date": "2015-06-26",
+        "max_date": "2020-06-26",
+        "split_date": "2020-06-26"
+      },
+      {
+        "individual_id": "t157",
+        "total_images": 26,
+        "train_images": 18,
+        "test_images": 8,
+        "span_years": 5.99,
+        "min_date": "2015-06-29",
+        "max_date": "2021-06-24",
+        "split_date": "2021-06-24"
+      },
+      {
+        "individual_id": "t174",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 5.99,
+        "min_date": "2015-06-30",
+        "max_date": "2021-06-25",
+        "split_date": "2019-06-13"
+      },
+      {
+        "individual_id": "t175",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 5.03,
+        "min_date": "2015-06-30",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t215",
+        "total_images": 19,
+        "train_images": 13,
+        "test_images": 6,
+        "span_years": 5.92,
+        "min_date": "2015-07-22",
+        "max_date": "2021-06-22",
+        "split_date": "2021-06-22"
+      },
+      {
+        "individual_id": "t231",
+        "total_images": 64,
+        "train_images": 44,
+        "test_images": 20,
+        "span_years": 5.01,
+        "min_date": "2016-06-21",
+        "max_date": "2021-06-25",
+        "split_date": "2019-06-19"
+      },
+      {
+        "individual_id": "t234",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 5.0,
+        "min_date": "2016-06-23",
+        "max_date": "2021-06-25",
+        "split_date": "2021-06-24"
+      },
+      {
+        "individual_id": "t243",
+        "total_images": 182,
+        "train_images": 127,
+        "test_images": 55,
+        "span_years": 5.92,
+        "min_date": "2015-07-25",
+        "max_date": "2021-06-28",
+        "split_date": "2020-07-15"
+      }
+    ]
+  },
+  "dataset_F_ge7years_count": {
+    "config": {
+      "name": "dataset_F_ge7years_count",
+      "min_years": 7,
+      "label": "≥7年(数量7:3)",
+      "split_method": "count"
+    },
+    "individual_count": 10,
+    "total_train_images": 326,
+    "total_test_images": 147,
+    "individual_details": [
+      {
+        "individual_id": "t007",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-09",
+        "split_date": "2020-07-01"
+      },
+      {
+        "individual_id": "t008",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 9.02,
+        "min_date": "2011-07-04",
+        "max_date": "2020-07-12",
+        "split_date": "2017-06-15"
+      },
+      {
+        "individual_id": "t014",
+        "total_images": 31,
+        "train_images": 21,
+        "test_images": 10,
+        "span_years": 7.93,
+        "min_date": "2011-07-10",
+        "max_date": "2019-06-13",
+        "split_date": "2018-07-03"
+      },
+      {
+        "individual_id": "t023",
+        "total_images": 49,
+        "train_images": 34,
+        "test_images": 15,
+        "span_years": 8.1,
+        "min_date": "2011-07-28",
+        "max_date": "2019-09-02",
+        "split_date": "2019-09-01"
+      },
+      {
+        "individual_id": "t025",
+        "total_images": 40,
+        "train_images": 28,
+        "test_images": 12,
+        "span_years": 7.75,
+        "min_date": "2011-09-18",
+        "max_date": "2019-06-18",
+        "split_date": "2018-08-19"
+      },
+      {
+        "individual_id": "t028",
+        "total_images": 63,
+        "train_images": 44,
+        "test_images": 19,
+        "span_years": 8.02,
+        "min_date": "2012-07-01",
+        "max_date": "2020-07-10",
+        "split_date": "2018-07-06"
+      },
+      {
+        "individual_id": "t033",
+        "total_images": 76,
+        "train_images": 53,
+        "test_images": 23,
+        "span_years": 8.96,
+        "min_date": "2012-07-10",
+        "max_date": "2021-06-26",
+        "split_date": "2019-09-02"
+      },
+      {
+        "individual_id": "t037",
+        "total_images": 34,
+        "train_images": 23,
+        "test_images": 11,
+        "span_years": 8.0,
+        "min_date": "2012-07-11",
+        "max_date": "2020-07-12",
+        "split_date": "2020-07-12"
+      },
+      {
+        "individual_id": "t067",
+        "total_images": 51,
+        "train_images": 35,
+        "test_images": 16,
+        "span_years": 7.93,
+        "min_date": "2013-07-21",
+        "max_date": "2021-06-26",
+        "split_date": "2019-06-15"
+      },
+      {
+        "individual_id": "t073",
+        "total_images": 44,
+        "train_images": 30,
+        "test_images": 14,
+        "span_years": 7.9,
+        "min_date": "2013-08-03",
+        "max_date": "2021-06-27",
+        "split_date": "2021-06-27"
+      }
+    ]
+  }
+}
